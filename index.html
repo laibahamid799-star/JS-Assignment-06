@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guess The Number</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+<div class="game-card">
+
+    <div class="header">
+        <span class="game-icon">🎯</span>
+        <h1>Guess The Number</h1>
+        <p>Can you guess the secret number?</p>
+    </div>
+
+    <!-- LEVELS -->
+    <div class="levels">
+        <button class="level-btn active" data-level="easy">
+            🟢 Easy
+        </button>
+
+        <button class="level-btn" data-level="medium">
+            🟡 Medium
+        </button>
+
+        <button class="level-btn" data-level="hard">
+            🔴 Hard
+        </button>
+    </div>
+
+    <!-- GAME INFO -->
+    <div class="game-info">
+
+        <div class="info-box">
+            <span>Range</span>
+            <strong id="range">1 - 10</strong>
+        </div>
+
+        <div class="info-box">
+            <span>Attempts</span>
+            <strong id="attempts">5</strong>
+        </div>
+
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="message" id="message">
+        🤔 Make your first guess!
+    </div>
+
+    <!-- INPUT -->
+    <div class="input-area">
+
+        <input
+            type="number"
+            id="guessInput"
+            placeholder="Enter your guess"
+        >
+
+        <button id="guessBtn">
+            Guess 🎯
+        </button>
+
+    </div>
+
+    <!-- PREVIOUS GUESSES -->
+    <div class="previous">
+        <h3>Previous Guesses</h3>
+
+        <div id="guessList" class="guess-list">
+            <span class="empty">No guesses yet</span>
+        </div>
+    </div>
+
+    <!-- NEW GAME -->
+    <button id="newGameBtn" class="new-game">
+        🔄 New Game
+    </button>
+
+</div>
+
+</div>
+
+    <script src="index.js"></script>
+</body>
+</html>
